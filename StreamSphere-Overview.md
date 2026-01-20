@@ -1,4 +1,4 @@
-# StreamSphere Overview
+# StreamSphere
 
 **One Platform, Infinite Worlds.**
 
