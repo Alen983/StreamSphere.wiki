@@ -37,7 +37,7 @@ StreamSphere is a full-stack streaming platform for watching movies and TV serie
    cd ../frontend && npm install
 Configure environment variables in server/.env
 
-Run the applications:
+### Run the applications:
 
 ### Backend
 ```bash
