@@ -40,7 +40,10 @@ Configure environment variables in server/.env
 Run the applications:
 
 ### Backend
-cd server && npm run dev
+```bash
+cd server
+npm run dev
+```
 
 ### Frontend (new terminal)
 cd frontend && npm run dev
