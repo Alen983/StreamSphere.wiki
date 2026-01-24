@@ -46,7 +46,10 @@ npm run dev
 ```
 
 ### Frontend (new terminal)
-cd frontend && npm run dev
+```bash
+cd frontend
+npm run dev
+```
 
 
 ### API
